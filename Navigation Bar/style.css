@@ -1,0 +1,88 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background:#bdbdbd;
+}
+
+/* Desktop Navbar */
+.navbar{
+    background:#7a7a7a;
+    padding:20px;
+    text-align:center;
+    position:relative;
+}
+
+/* Desktop Menu */
+.menu{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    gap:60px;
+}
+
+.menu li{
+    color:white;
+    cursor:pointer;
+}
+
+/* Hamburger */
+.hamburger{
+    font-size:28px;
+    color:white;
+    position:absolute;
+    left:20px;
+    top:15px;
+    cursor:pointer;
+    display:none;
+}
+
+/* Mobile Fullscreen Menu */
+.mobile-menu{
+    position:fixed;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:#333;
+    transition:0.4s;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Mobile Menu List */
+.mobile-menu ul{
+    list-style:none;
+    text-align:center;
+}
+
+.mobile-menu li{
+    color:white;
+    font-size:20px;
+    margin:40px 0;
+}
+
+/* Close Button */
+.close-btn{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+}
+
+/* Mobile Mode */
+@media(max-width:800px){
+
+    .desktop-menu{
+        display:none;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+}
